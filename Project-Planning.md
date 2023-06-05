@@ -1,18 +1,22 @@
 
-- gsDesign2  
+# Package development 
 
-- gsDesign2 Shiny (Gregory) 
+## gsDesign2 
 
-- grammar design 
-  + package development 
+## simtrial 
 
-- simtrial 
-  + multiple endpoint 
+## grammer of design 
 
-- computational improvement (Nan)
-  + simtrial - data table
-  + gsDesign2 - C++
+# Computation Efficiency 
 
-- Manuscript 
-  + gsDesign Shiny Book (Keaven/Nan)
-  + gsDesign2 under NPH (Yujie/Yilong)
+- simtrial -> data.table 
+- gsDesign2 -> C++ 
+
+# Shiny 
+
+- gsDesign2 Shiny 
+
+# Manuscript 
+ 
+- gsDesign Shiny Book (Keaven/Nan)
+- gsDesign2 under NPH (Yujie/Yilong)
