@@ -8,21 +8,22 @@ For each stream, we need a direct response person to ensure the work is delivere
 
 # Package development 
 
-## gsDesign2 
+## `gsDesign2` (Yujie -> Maintainer)
 
+- software best practice (Yilong)
 - documentation of `info_scale` (Yujie)
 - examples of updated design (Yujie)
 - add gs_power_ve and gs_design_ve (Keaven)
 - add as_rtf and as_flextable (SP?)
 - implement stratified sample size method from Bernstein and Lagakos (?)
 
-## simtrial 
+## `simtrial` (Nan -> Maintainer)
 
 - add RMST
 
-## grammar of design/simulations
+## Grammar of design/simulations (De-prioritize) 
 
-# Computational Efficiency 
+# Computational efficiency (Nan drive with contractor) 
 
 - simtrial -> data.table (?)
 - gsDesign2::gs_bound_spending -> C++ (SP?)
