@@ -1,39 +1,39 @@
-Propose to split the work into four streams. 
-For each stream, we need a direct response person to ensure the work is delivered as planned with agreed priority.   
+Propose to split the work into four streams.
+For each stream, we need a direct response person to ensure the work is delivered as planned with agreed priority.
 
-- package development: the goal is to ensure R packages API are user-friendly, and results are accurate.  
-- computational efficiency: the goal is to ensure a more efficient version of implementation with accurate results. 
-- shiny: the goal is to use API to build Shiny app for general user. 
-- manuscript: the goal is to provide clear documentation.  
+- Package development: the goal is to ensure R packages API are user-friendly, and results are accurate.
+- Computational efficiency: the goal is to ensure a more efficient version of implementation with accurate results.
+- Shiny: the goal is to use API to build Shiny app for general user.
+- Publishing: the goal is to provide clear documentation.
 
-# Package development 
+# Package development
 
-## `gsDesign2` (Yujie -> Maintainer)
+## gsDesign2 (Yujie -> Maintainer)
 
-- software best practice (Yilong).
-- documentation of `info_scale` (Yujie).
-- examples of updated design (Yujie).
-- add gs_power_ve and gs_design_ve (Keaven).
-- add as_rtf and as_flextable (SP?).
-- implement stratified sample size method from Bernstein and Lagakos (?).
+- Software engineering best practice (Yilong).
+- Documentation of `info_scale` (Yujie).
+- Examples of updated design (Yujie).
+- Add gs_power_ve and gs_design_ve (Keaven).
+- Add `as_r2rtf()` and `as_flextable()` (SP?).
+- Implement stratified sample size method from Bernstein and Lagakos (?).
 
-## `simtrial` (Nan -> Maintainer)
+## simtrial (Nan -> Maintainer)
 
-- add RMST.
+- Add RMST.
 
-## Grammar of design/simulations (De-prioritize) 
+## Grammar of design/simulations (De-prioritize)
 
-# Computational efficiency (Nan drive with contractor) 
+# Computational efficiency (Nan drive with contractor)
 
-- simtrial -> data.table (?).
-- gsDesign2::gs_bound_spending -> C++ (SP?).
-- gsDesign2::expected_event -> data.table (?).
+- simtrial -> data.table rewrite (?).
+- gsDesign2::gs_bound_spending -> C++ rewrite (SP?).
+- gsDesign2::expected_event -> data.table rewrite (?).
 
-# Shiny 
+# Shiny
 
-- gsDesign2 Shiny (Greg/Bing).
+- gsDesign2Shiny (Gregory/Bing).
 
-# Manuscript 
- 
-- gsDesign Shiny Book (Keaven/Nan).
+# Publishing
+
 - gsDesign2 under NPH (Yujie/Yilong).
+- gsDesign Shiny Book (Keaven/Nan).
