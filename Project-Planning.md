@@ -16,7 +16,7 @@ For each stream, we need a direct response person to ensure the work is delivere
 - Documentation of `info_scale` (Yujie).
 - Examples of updated design (Yujie).
 - Add `gs_power_ve()` and `gs_design_ve()` (Keaven).
-- Add `as_r2rtf()` and `as_flextable()` (Nan drive with SP).
+- Add `as_r2rtf()` and `as_flextable()` (Yilong with SP).
 - Implement stratified sample size method from Bernstein and Lagakos (?).
 
 ## simtrial
