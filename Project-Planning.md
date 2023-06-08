@@ -15,6 +15,7 @@ For each stream, we need a direct response person to ensure the work is delivere
 - Software engineering best practice (Yilong).
 - Documentation of `info_scale` (Yujie).
 - Examples of updated design (Yujie).
+- Vignette of the information under the null and alternative hypothesis (Yujie).
 - Add `gs_power_ve()` and `gs_design_ve()` (Keaven).
 - Add `as_r2rtf()` and `as_flextable()` (Yilong with SP).
 - Implement stratified sample size method from Bernstein and Lagakos (?).
@@ -29,11 +30,17 @@ For each stream, we need a direct response person to ensure the work is delivere
 
 (De-prioritize)
 
+- distsurv (Yujie and Nan).
+- gscut (Yujie).
+- gsspending (Yujie).
+- wlrweight (Yujie).
+- tidygsd (Yujie)
+
 # Computational efficiency
 
 (Nan drive with SP and contractor)
 
-- simtrial -> data.table rewrite (Nan drive with contractor).
+- simtrial -> data.table rewrite (Nan drive with the contractor).
 - `gsDesign2::gs_bound_spending()` -> C++ rewrite (Nan drive with SP).
 - `gsDesign2::expected_event()` -> data.table rewrite (?).
 
