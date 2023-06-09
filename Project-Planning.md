@@ -24,7 +24,8 @@ For each stream, we need a direct response person to ensure the work is delivere
 
 (Nan -> Maintainer)
 
-- Add RMST. (?)
+- add RMST. (?)
+- correlated endpoints (Hongtao)
 
 ## Grammar of design/simulations
 
