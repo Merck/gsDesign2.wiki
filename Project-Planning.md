@@ -53,3 +53,8 @@ For each stream, we need a direct response person to ensure the work is delivere
 
 - gsDesign2 under NPH paper (Yujie/Yilong).
 - gsDesign Shiny book (Keaven/Nan).
+
+# Reasearch
+
+- futility bound under NPH
+- update bound at the time of analysis (reference: https://journals.sagepub.com/doi/full/10.1177/17407745211072848)
